@@ -1,0 +1,7 @@
+num= int (input('enter number:'))
+if(num==0):
+    print('the number is netral.')
+elif(num>0):
+    print('the number is positive')
+else:
+    print('the number is negative')    
